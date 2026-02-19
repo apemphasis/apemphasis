@@ -1,5 +1,10 @@
-## Hi there 👋
-
+## Hey, World!
+Welcome to my profile! Here you can find some of my pet-projects and university assignments (not all of them). 
+#### Top-4 facts about me:
+ - Spec: Go Software Developer
+ - Education: Applied Mathematics and Computer Science
+ - Inerests: Backend, WEB3, Blockchain
+ - Side Activites: Math, Digital Design 
 <!--
 **apemphasis/apemphasis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
